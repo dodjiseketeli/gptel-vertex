@@ -133,6 +133,14 @@ Default refreshes 100 seconds before expiry to ensure reliability."
      :input-cost 2.0
      :output-cost 12.00
      :cutoff-date "2025-01")
+    (claude-sonnet-4-6
+     :description "The best combination of speed and intelligence"
+     :capabilities (media tool-use cache)
+     :mime-types ("image/jpeg" "image/png" "image/gif" "image/webp" "application/pdf")
+     :context-window 1000
+     :input-cost 3
+     :output-cost 15
+     :cutoff-date "2025-08")
     (claude-sonnet-4-5@20250929
      :description "High-performance model with exceptional reasoning"
      :capabilities (media tool-use)
