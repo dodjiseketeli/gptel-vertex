@@ -1150,7 +1150,7 @@ Example:
   ;; Create header function if not provided
   (unless header
     (setq header
-          (lambda ()
+          (lambda (info)
             ;; Ensure we have a valid vertex backend
             (unless (gptel-vertex-p gptel-backend)
               (error "Current backend is not a Vertex AI backend"))
@@ -1170,7 +1170,7 @@ Example:
           :project-id project-id
           :location location
           :publisher "google"  ; Default, updated dynamically
-          :url (lambda ()
+          :url (lambda (info)
                  (let* ((model-name (gptel--model-name gptel-model))
                         (publisher (gptel-vertex--detect-publisher model-name))
                         (publisher-name (gptel-vertex--get-publisher-name publisher))
